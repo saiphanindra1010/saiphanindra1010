@@ -1,4 +1,6 @@
-I am a Software Engineer specializing in Platform and Backend Systems. I build the core systems behind high-throughput, low-latency SaaS platforms, focusing on systems-level engineering, scalable primitives, service decoupling, and reliability under heavy load. My work includes high-concurrency, memory-safe services using Go for performance-critical paths and Node.js/Python for APIs and async systems, along with cloud-native infrastructure on AWS using Kubernetes and Docker, and platform orchestration through CI/CD, service meshes, and automation. I specialize in decomposing monoliths into resilient, independently scalable services, enabling fault isolation, multi-tenant efficiency, and predictable performance in distributed environments.
+### Hi, I'm Sai Phanindra
+
+Software Engineer specializing in platform and backend systems. I build core systems for high-throughput, low-latency SaaS platforms, using Go for performance-critical services and Node.js/Python for APIs and async workloads on AWS with Kubernetes and Docker. I focus on decomposing monoliths into resilient services that scale independently and behave predictably under load.
 
 ## Technical Tools
 
@@ -16,16 +18,14 @@ Prometheus, Grafana, OpenTelemetry, Distributed Tracing
 
 
 
-## Side Projects
-- [SessionVault](https://github.com/saiphanindra1010/SessionVault) - Shared session memory for MCP clients that enables AI applications to persist and reuse structured context across sessions. Provides MCP tools for saving, loading, semantic search, listing, and deleting sessions, with embedding-based retrieval and API-key authentication. Designed for integration with Claude Desktop, Cursor, and VS Code through a remote MCP server.
-- [pg_vitals](https://github.com/saiphanindra1010/pg_vitals) - A modern terminal UI for **live PostgreSQL performance analysis**. Built for
-operators, DBAs, and backend engineers who want to know *what their database is
-doing right now* without leaving the terminal.
-- [Techdigest](http://techdigest.saiphanindra.com/) - a minimal feed aggregator to keep up with hundreds of tech blogs in one place.
-- [SafeStream](https://github.com/saiphanindra1010/SafeStream) - Real-time AI moderation for YouTube Live chat, filtering spam and toxic messages
+## Side projects
 
-  
-
+- [Muster](https://saiphanindra1010.github.io/muster/) - Give your AI bots names, faces, and jobs — then close the laptop and they keep working. Each bot is its own OpenCode agent with its own chat, skills, and tool permissions, running locally on your machine. No account, no hosted workspace.
+- [valo_trainer](https://github.com/saiphanindra1010/valo_trainer) - Tag the bot with your Riot ID and get a coach in Discord: verified stats from your real games, one fix to focus on, and a death map showing where you keep dying. Every number is computed before the AI says a word, so the advice can't make things up.
+- [SessionVault](https://github.com/saiphanindra1010/SessionVault) - Stop re-explaining your project to every new AI chat. SessionVault gives Claude, Cursor, and VS Code one shared, searchable memory over MCP — save a session once, and any tool can pick it back up.
+- [pg_vitals](https://github.com/saiphanindra1010/pg_vitals) - Your database is talking; pg_vitals listens. A terminal dashboard for live queries, waits, and hot spots as they happen — no more bouncing between psql and three dashboards mid-incident.
+- [Techdigest](https://techdigest.saiphanindra.com/) — Hundreds of blogs, one quiet feed. Techdigest pulls your engineering reading into a single chronological list: no algorithm deciding what you see, and no account to make.
+- [SafeStream](https://github.com/saiphanindra1010/SafeStream) — Live chat moves faster than any moderator. SafeStream watches YouTube Live chat as it happens, runs each message past an AI classifier, and surfaces spam and toxicity before they bury the conversation.
 
 ## Latest Blog Posts
 
