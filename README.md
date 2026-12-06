@@ -24,8 +24,8 @@ Prometheus, Grafana, OpenTelemetry, Distributed Tracing
 - [valo_trainer](https://github.com/saiphanindra1010/valo_trainer) - Tag the bot with your Riot ID and get a coach in Discord: verified stats from your real games, one fix to focus on, and a death map showing where you keep dying. Every number is computed before the AI says a word, so the advice can't make things up.
 - [SessionVault](https://github.com/saiphanindra1010/SessionVault) - Stop re-explaining your project to every new AI chat. SessionVault gives Claude, Cursor, and VS Code one shared, searchable memory over MCP — save a session once, and any tool can pick it back up.
 - [pg_vitals](https://github.com/saiphanindra1010/pg_vitals) - Your database is talking; pg_vitals listens. A terminal dashboard for live queries, waits, and hot spots as they happen — no more bouncing between psql and three dashboards mid-incident.
-- [Techdigest](https://techdigest.saiphanindra.com/) — Hundreds of blogs, one quiet feed. Techdigest pulls your engineering reading into a single chronological list: no algorithm deciding what you see, and no account to make.
-- [SafeStream](https://github.com/saiphanindra1010/SafeStream) — Live chat moves faster than any moderator. SafeStream watches YouTube Live chat as it happens, runs each message past an AI classifier, and surfaces spam and toxicity before they bury the conversation.
+- [Techdigest](https://techdigest.saiphanindra.com/) - Hundreds of blogs, one quiet feed. Techdigest pulls your engineering reading into a single chronological list: no algorithm deciding what you see, and no account to make.
+- [SafeStream](https://github.com/saiphanindra1010/SafeStream) - Live chat moves faster than any moderator. SafeStream watches YouTube Live chat as it happens, runs each message past an AI classifier, and surfaces spam and toxicity before they bury the conversation.
 
 ## Latest Blog Posts
 
